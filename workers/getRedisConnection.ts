@@ -8,7 +8,6 @@ const config: RedisOptions = {
 const connection = new Redis({
   host: "localhost",
   port: 6379,
-  ...config,
 });
 
 export const getRedisConnection = () => connection;
